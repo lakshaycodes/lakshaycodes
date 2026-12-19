@@ -18,5 +18,5 @@ I'm an **Electronics and Communication Engineering student** at **NSUT Delhi** w
 ## 📫 Let's Connect!
 - **GitHub**: [https://github.com/lakshaycodes](https://github.com/lakshaycodes)
 - **LinkedIn**: [https://linkedin.com/in/lakshayyaggarwall](https://linkedin.com/in/lakshayyaggarwall)
-- **Email**: [lakshayyaggarwwall@gmail.com](mailto:lakshayyaggarwall@gmail.com)
+- **Email**: [lakshayyaggarwall@gmail.com](mailto:lakshayyaggarwall@gmail.com)
 
